@@ -1,6 +1,6 @@
 Package: SIMLR
-Version: 1.41.0
-Date: 2026-11-16
+Version: 1.40.0
+Date: 2026-11-27
 Title: 
     Single-cell Interpretation via Multi-kernel LeaRning (SIMLR)
 Authors@R: c(person("Daniele", "Ramazzotti", role=c("aut"),email="daniele.ramazzotti@unimib.it",
